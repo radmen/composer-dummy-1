@@ -1,0 +1,17 @@
+{
+    "name": "radmen/dummy-1",
+    "description": "A dummy package for testing purpose",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Radmen\\Dummy1\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Radoslaw Mejer",
+            "email": "radmen@radmen.info"
+        }
+    ],
+    "require": {}
+}
